@@ -1,0 +1,10 @@
+*.gguf
+*.safetensors
+*.bin
+*.h5
+DONE.txt
+dl.log
+verify.log
+models/
+__pycache__/
+*.pyc
